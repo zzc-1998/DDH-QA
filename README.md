@@ -35,7 +35,7 @@ You can load the database (only distorted DDHs) via [Onedrive](https://1drv.ms/u
 | :------------------------------------------------: | :----------------------------------------------------------: |
 |  Digital Human Heads Quality Assessment Database   | [DHHQA]([zzc-1998/DHHQA: Official access to 'Perceptual Quality Assessment for Digital Human Heads' (github.com)](https://github.com/zzc-1998/DHHQA)) |
 
-**If you have any problems and ideas, welcome to send to zzc1998@sjtu.edu.cn/aokzyj@gmail.com.  ** ⭐⭐⭐
+**If you have any problems and ideas, welcome to send to orangendazhang@gmail.com/aokzyj@gmail.com.  ** ⭐⭐⭐
 
 **We will send back a e-mail as soon as possible !!!**
 
